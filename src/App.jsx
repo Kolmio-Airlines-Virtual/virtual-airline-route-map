@@ -198,7 +198,7 @@ export default function App() {
        <MapContainer center={DEFAULT_CENTER} zoom={2} minZoom={2} maxZoom={8} scrollWheelZoom={!embed} worldCopyJump>
 <TileLayer
   attribution='&copy; OpenStreetMap contributors &copy; CARTO'
-  url="https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}.png?key=cb1_5vcg_2_c343e03210760090b6c2dda6"
+  url="https://basemaps.cartocdn.com/rastertiles/dark_all/2/1/1.png?key=cb1_5vcg_2_c343e03210760090b6c2dda6"
   maxZoom={20}
 />       
         <FitRoutes routes={visibleRoutes}/>
