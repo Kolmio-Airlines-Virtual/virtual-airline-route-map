@@ -196,10 +196,11 @@ export default function App() {
       {loading ? <div className="map-message">Loading route network…</div> :
        error ? <div className="map-message error">{error}</div> :
        <MapContainer center={DEFAULT_CENTER} zoom={2} minZoom={2} maxZoom={8} scrollWheelZoom={!embed} worldCopyJump>
-        <TileLayer
-  attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+<TileLayer
+  attribution='&copy; OpenStreetMap contributors &copy; CARTO'
   url="https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}.png?key=cb1_5vcg_2_c343e03210760090b6c2dda6"
-          />
+  maxZoom={20}
+/>       
         <FitRoutes routes={visibleRoutes}/>
         {visibleRoutes.map(r=>{
           if (!r.origin || !r.destination) return null;
