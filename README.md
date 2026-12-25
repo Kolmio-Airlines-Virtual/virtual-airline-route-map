@@ -52,8 +52,8 @@ cp .env.example .env
 Edit `.env`:
 
 ```env
-VITE_SUPABASE_URL=https://YOUR-PROJECT.supabase.co
-VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY
+VITE_SUPABASE_URL=https://dbqlzkcnnblkvwbbthuc.supabase.co
+VITE_SUPABASE_ANON_KEY=sb_publishable_vEt9kN93dhbN5IfeyZZwBQ_Pk8nG3ug
 ```
 
 Then run:
